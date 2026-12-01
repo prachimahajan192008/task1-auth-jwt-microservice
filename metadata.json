@@ -1,0 +1,6 @@
+{
+  "name": "AuthCore RBAC & JWT Microservice",
+  "description": "Self-contained Role-Based User Authentication & JWT Microservice with token rotation, granular RBAC permissions, SQLite migrations, and audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
